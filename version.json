@@ -1,0 +1,10 @@
+{
+ "format": "e150-vault-aes256gcm",
+ "iterations": 310000,
+ "fingerprint": "c4096a0e4e030be4",
+ "vault_file": "vault-v3-c4096a0e4e030be4.bin",
+ "as_of": "2026-12-25",
+ "vault_bytes": 3522084,
+ "vault_sha256": "1e238baa4e4b37a2",
+ "commit": "02de54e5e215fe581e9aaac8ff8f3a60877dba6d"
+}
