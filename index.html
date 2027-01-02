@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>长赢指数投资计划 · 150份</title>
+<link rel="icon" href="data:,">
+<style>
+  :root{
+    --navy:#1e3a5f; --navy-d:#14283f; --gold:#b58b3a; --cream:#f3eee2;
+    --ink:#1f2a37; --sub:#7a8494; --line:#e3ded2; --err:#c0392b;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{height:100%}
+  body{
+    margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    background:radial-gradient(1200px 600px at 50% -10%, #fbf8f0 0%, var(--cream) 55%, #e8e1d0 100%);
+    color:var(--ink);
+    display:flex; align-items:center; justify-content:center;
+    padding:24px 16px calc(24px + env(safe-area-inset-bottom));
+    min-height:100vh; min-height:100dvh;
+  }
+  .card{
+    width:100%; max-width:392px;
+    background:#fff; border:1px solid rgba(30,58,95,.08);
+    border-radius:20px; padding:32px 26px 22px;
+    box-shadow:0 18px 50px rgba(20,40,63,.14), 0 2px 6px rgba(20,40,63,.05);
+  }
+  .badge{
+    width:56px; height:56px; border-radius:16px; margin:0 auto 16px;
+    background:linear-gradient(150deg, var(--navy) 0%, var(--navy-d) 100%);
+    color:#f4ead1; font-weight:800; font-size:19px; letter-spacing:.5px;
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 6px 16px rgba(30,58,95,.28);
+    position:relative;
+  }
+  .badge::after{
+    content:""; position:absolute; inset:3px; border-radius:13px;
+    border:1px solid rgba(244,234,209,.28); pointer-events:none;
+  }
+  h1{margin:0; text-align:center; font-size:19px; font-weight:700; letter-spacing:.3px; color:var(--navy-d)}
+  .sub{margin:7px 0 22px; text-align:center; font-size:13px; color:var(--sub); letter-spacing:.2px}
+  .field{position:relative; margin-bottom:14px}
+  #pwd{
+    width:100%; height:50px; padding:0 46px 0 15px;
+    border:1.5px solid var(--line); border-radius:12px;
+    font-size:16px; color:var(--ink); background:#fcfbf8; outline:none;
+    transition:border-color .15s, box-shadow .15s, background .15s;
+    font-family:inherit;
+  }
+  #pwd:focus{border-color:var(--navy); background:#fff; box-shadow:0 0 0 3px rgba(30,58,95,.10)}
+  #pwd::placeholder{color:#b3b9c4}
+  #eye{
+    position:absolute; right:6px; top:50%; transform:translateY(-50%);
+    width:38px; height:38px; border:0; background:transparent; cursor:pointer;
+    color:#9aa3b2; display:flex; align-items:center; justify-content:center; border-radius:9px;
+  }
+  #eye:hover{background:#f2efe7; color:var(--navy)}
+  #eye svg{width:20px; height:20px; display:block}
+  #go{
+    width:100%; height:50px; border:0; border-radius:12px; cursor:pointer;
+    background:linear-gradient(150deg, var(--navy) 0%, var(--navy-d) 100%);
+    color:#fff; font-size:15.5px; font-weight:700; letter-spacing:3px;
+    font-family:inherit;
+    box-shadow:0 6px 16px rgba(30,58,95,.24);
+    transition:transform .06s, opacity .15s, box-shadow .15s;
+  }
+  #go:active{transform:translateY(1px); box-shadow:0 3px 8px rgba(30,58,95,.22)}
+  #go:disabled{opacity:.65; cursor:default}
+  #err{
+    min-height:20px; margin-top:11px; text-align:center;
+    font-size:13px; color:var(--err); line-height:20px;
+  }
+  .note{
+    margin-top:16px; padding-top:14px; border-top:1px solid #f0ece2;
+    font-size:11.5px; color:#9aa3b2; text-align:center; line-height:1.7;
+  }
+  .note b{color:var(--gold); font-weight:600}
+  .remember-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:16px 0 4px}
+  .remember{font-size:12px;color:var(--sub);display:flex;align-items:center;gap:6px;cursor:pointer}
+  .remember input{accent-color:var(--navy);width:14px;height:14px}
+  #clr{border:0;background:transparent;color:var(--navy);font-size:11.5px;cursor:pointer;text-decoration:underline;padding:0}
+  @media (max-width:360px){
+    .card{padding:26px 18px 18px}
+    h1{font-size:17px}
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge">150</div>
+    <h1>长赢指数投资计划 · 150份</h1>
+    <p class="sub">此页面已加密 · 输入访问密码后解密查看</p>
+    <form id="f" autocomplete="off" novalidate>
+      <div class="field">
+        <input id="pwd" type="password" placeholder="访问密码" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="text" aria-label="访问密码">
+        <button type="button" id="eye" aria-label="显示密码" title="显示/隐藏密码">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12Z"/><circle cx="12" cy="12" r="3.2"/></svg>
+        </button>
+      </div>
+      <button id="go" type="submit">解 锁</button>
+      <div class="remember-row">
+        <label class="remember"><input type="checkbox" id="rem"> 记住这台设备（30 天免输密码）</label>
+        <button type="button" id="clr" hidden>清除记忆</button>
+      </div>
+    </form>
+    <div id="err" role="alert"></div>
+    <div class="note">内容在你的设备上<b>本地解密</b>，不经过服务器<br>勾选后本机保存解锁凭证，30 天内免输密码；每次打开自动续期，可随时清除</div>
+  </div>
+
+<script>
+(function(){
+  'use strict';
+  var $id = function(i){ return document.getElementById(i); };
+  var pwd = $id('pwd'), go = $id('go'), err = $id('err'), eye = $id('eye');
+  var vaultPromise = null, busy = false;
+  // 密文下载源：GitHub Pages 在国内很慢（1MB 常需 30~60s+），优先走 jsDelivr 镜像竞速；
+  // 文件名带内容指纹（version.json 指定），避免 jsDelivr 12h 缓存导致更新后仍取到旧密文。
+  var MIRROR_BASE = [
+    'https://fastly.jsdelivr.net/gh/sirotannn/changying150-pages@',
+    'https://gcore.jsdelivr.net/gh/sirotannn/changying150-pages@',
+    'https://testingcf.jsdelivr.net/gh/sirotannn/changying150-pages@'
+  ];
+
+  function fetchOne(url, ms){
+    var handle = {};
+    handle.promise = new Promise(function(resolve, reject){
+      var done = false;
+      var ctl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+      handle.abort = function(){ if(done) return; done = true; try{ if(ctl) ctl.abort(); }catch(e){} reject(new Error('aborted')); };
+      var timer = setTimeout(function(){
+        if(done) return; done = true;
+        try{ if(ctl) ctl.abort(); }catch(e){}
+        reject(new Error('timeout'));
+      }, ms);
+      fetch(url, {cache:'no-store', signal: ctl ? ctl.signal : undefined})
+        .then(function(r){ if(!r.ok) throw new Error('http ' + r.status); return r.arrayBuffer(); })
+        .then(function(ab){ if(done) return; done = true; clearTimeout(timer); resolve(ab); })
+        .catch(function(e){ if(done) return; done = true; clearTimeout(timer); reject(e); });
+    });
+    handle.promise.catch(function(){});
+    return handle;
+  }
+
+  function raceMirrors(file, commit){
+    var ref = commit || 'main';
+    return new Promise(function(resolve, reject){
+      var handles = MIRROR_BASE.map(function(b){ return fetchOne(b + ref + '/' + file, 6000); });
+      var failed = 0, settled = false;
+      handles.forEach(function(h){
+        h.promise.then(function(ab){
+          if(settled) return; settled = true;
+          handles.forEach(function(o){ if(o !== h && o.abort) o.abort(); });   // 胜出后中止其余，释放带宽
+          resolve(ab);
+        }).catch(function(){
+          failed++;
+          if(failed === handles.length && !settled) reject(new Error('mirrors failed'));
+        });
+      });
+    });
+  }
+
+  function loadVault(){
+    if(!vaultPromise){
+      vaultPromise = fetch('version.json', {cache:'no-store'})
+        .then(function(r){ return r.ok ? r.json() : {}; })
+        .catch(function(){ return {}; })
+        .then(function(meta){
+          var file = meta.vault_file || 'vault.bin';
+          return raceMirrors(file, meta.commit).catch(function(){ return fetchOne(file, 60000).promise; });
+        })
+        .then(function(ab){ return ab; }, function(){ vaultPromise = null; throw new Error('vault load failed'); });
+    }
+    return vaultPromise;
+  }
+  loadVault().catch(function(){});
+
+  function setErr(msg){ err.textContent = msg || ''; }
+
+  function parseVault(buf){
+    var u = new Uint8Array(buf);
+    if(u.length < 40) throw new Error('vault too small');
+    var magic = String.fromCharCode(u[0],u[1],u[2],u[3]);
+    if(magic !== 'E150' || (u[4] !== 1 && u[4] !== 2 && u[4] !== 3)) throw new Error('bad format');
+    var iter = (u[5]<<24 | u[6]<<16 | u[7]<<8 | u[8]) >>> 0;
+    if(u[4] === 3){
+      if(u.length < 97) throw new Error('vault too small');
+      return {ver:3, iter:iter, kekSalt:u.slice(9,25), wn:u.slice(25,37),
+              wrapped:u.slice(37,85), dn:u.slice(85,97), ct:u.slice(97)};
+    }
+    return {ver: u[4], iter: iter, salt: u.slice(9, 25), nonce: u.slice(25, 37), ct: u.slice(37)};
+  }
+
+  function decompressGzip(ab){
+    if(typeof DecompressionStream === 'undefined') return Promise.reject(new Error('browser-too-old'));
+    try{
+      var ds = new DecompressionStream('gzip');
+      return new Response(new Blob([ab]).stream().pipeThrough(ds)).arrayBuffer();
+    }catch(e){ return Promise.reject(new Error('browser-too-old')); }
+  }
+
+  /* ver=3：用 KEK 解包随机 DEK，再用 DEK 解密密文 */
+  function decryptWithKek(kek, b){
+    return crypto.subtle.decrypt({name:'AES-GCM', iv:b.wn, tagLength:128}, kek, b.wrapped)
+      .then(function(dekRaw){ return crypto.subtle.importKey('raw', dekRaw, {name:'AES-GCM'}, false, ['decrypt']); })
+      .then(function(dek){ return crypto.subtle.decrypt({name:'AES-GCM', iv:b.dn, tagLength:128}, dek, b.ct); })
+      .then(decompressGzip)
+      .then(function(plain){ return new TextDecoder('utf-8').decode(plain); });
+  }
+
+  function deriveKek(pwdStr, salt, iter){
+    return crypto.subtle.importKey('raw', new TextEncoder().encode(pwdStr), 'PBKDF2', false, ['deriveKey'])
+      .then(function(baseKey){
+        return crypto.subtle.deriveKey(
+          {name:'PBKDF2', salt:salt, iterations:iter, hash:'SHA-256'},
+          baseKey, {name:'AES-GCM', length:256}, true, ['decrypt']);
+      });
+  }
+
+  function decryptHTML(pwdStr, buf){
+    var b = parseVault(buf);
+    if(b.ver === 3){
+      return deriveKek(pwdStr, b.kekSalt, b.iter)
+        .then(function(kek){ return decryptWithKek(kek, b).then(function(html){ return {html:html, kek:kek}; }); });
+    }
+    return deriveKek(pwdStr, b.salt, b.iter)
+      .then(function(key){ return crypto.subtle.decrypt({name:'AES-GCM', iv:b.nonce, tagLength:128}, key, b.ct); })
+      .then(function(raw){ return b.ver === 2 ? decompressGzip(raw) : raw; })
+      .then(function(plain){ return {html:new TextDecoder('utf-8').decode(plain), kek:null}; });
+  }
+
+  /* ---------- 本机记住解锁密钥（IndexedDB + localStorage 双通道，30 天过期，自动续期） ----------
+     手机浏览器（微信/App 内 WebView、Safari 清理网站数据）常单独清掉 IndexedDB，
+     因此同时写一份带过期时间的 localStorage 备份；任一通道有效即可免密解锁。
+     KEK 由口令 PBKDF2 派生，两项均只存在本机同源存储，不上传任何服务器。 */
+  var REMEMBER_MS = 30 * 24 * 3600 * 1000;
+  var LS_REM = 'e150_rem', LS_KEK = 'e150_kek';
+  function lsGet(k){ try{ var v = localStorage.getItem(k); return v ? JSON.parse(v) : null; }catch(e){ return null; } }
+  function lsSet(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+  function lsDel(k){ try{ localStorage.removeItem(k); }catch(e){} }
+  function b64e(ab){
+    var u = new Uint8Array(ab), s = '';
+    for(var i=0;i<u.length;i++) s += String.fromCharCode(u[i]);
+    return btoa(s);
+  }
+  function b64d(s){
+    var bin = atob(s), u = new Uint8Array(bin.length);
+    for(var i=0;i<bin.length;i++) u[i] = bin.charCodeAt(i);
+    return u.buffer;
+  }
+  function importKek(raw){
+    return crypto.subtle.importKey('raw', raw, {name:'AES-GCM'}, true, ['decrypt']);
+  }
+  function idb(){
+    return new Promise(function(res, rej){
+      if(!window.indexedDB) return rej(new Error('no-idb'));
+      var r = indexedDB.open('e150_unlock', 1);
+      r.onupgradeneeded = function(){ r.result.createObjectStore('k'); };
+      r.onsuccess = function(){ res(r.result); };
+      r.onerror = function(){ rej(r.error); };
+    });
+  }
+  function saveKek(kek){
+    var exp = Date.now() + REMEMBER_MS;
+    lsSet(LS_REM, {exp: exp});
+    var pIdb = idb().then(function(db){
+      return new Promise(function(res, rej){
+        var tx = db.transaction('k', 'readwrite');
+        tx.objectStore('k').put({key:kek, exp:exp}, 'kek');
+        tx.oncomplete = function(){ res(); }; tx.onerror = function(){ rej(tx.error); };
+      });
+    }).catch(function(){});
+    var pLs = crypto.subtle.exportKey('raw', kek).then(function(raw){
+      lsSet(LS_KEK, {b64: b64e(raw), exp: exp});
+    }).catch(function(){});
+    return Promise.all([pIdb, pLs]);
+  }
+  function getKek(){
+    return idb().then(function(db){
+      return new Promise(function(res, rej){
+        var tx = db.transaction('k', 'readonly');
+        var q = tx.objectStore('k').get('kek');
+        q.onsuccess = function(){ var rec=q.result; res(rec && rec.exp > Date.now() ? rec.key : null); };
+        q.onerror = function(){ rej(q.error); };
+      });
+    }).catch(function(){ return null; }).then(function(kek){
+      if(kek) return kek;
+      var rec = lsGet(LS_KEK);
+      if(!rec || !(rec.exp > Date.now()) || !rec.b64) return null;
+      return importKek(b64d(rec.b64)).then(function(k){
+        saveKek(k).catch(function(){});   // 回填 IndexedDB
+        return k;
+      }).catch(function(){ return null; });
+    });
+  }
+  function clearKek(keepRem){
+    if(!keepRem){ lsDel(LS_REM); $id('rem').checked = false; }
+    lsDel(LS_KEK);
+    return idb().then(function(db){
+      return new Promise(function(res){
+        var tx = db.transaction('k', 'readwrite');
+        tx.objectStore('k').delete('kek');
+        tx.oncomplete = function(){ res(); }; tx.onerror = function(){ res(); };
+      });
+    }).catch(function(){});
+  }
+
+  function showHTML(html){
+    go.textContent = '渲 染 中 …';
+    document.open();
+    document.write(html);
+    document.close();
+  }
+
+  function unlock(){
+    if(busy) return;
+    var p = pwd.value;
+    if(!p){ setErr('请输入访问密码'); pwd.focus(); return; }
+    busy = true; setErr('');
+    go.disabled = true; go.textContent = '解 锁 中 …';
+    loadVault()
+      .then(function(buf){
+        go.textContent = '解 密 中 …';
+        return decryptHTML(p, buf);
+      })
+      .then(function(r){
+        var remembered = (lsGet(LS_REM) || {}).exp > Date.now();
+        if(r.kek && ($id('rem').checked || remembered)) saveKek(r.kek).catch(function(){});
+        showHTML(r.html);
+      })
+      .catch(function(e){
+        busy = false;
+        go.disabled = false; go.textContent = '解 锁';
+        if(e && String(e.message || e).indexOf('browser-too-old') >= 0){
+          setErr('浏览器版本过旧，无法解密（需 iOS 16.4+ / Chrome 80+）');
+        } else if(e && (e.name === 'OperationError' || String(e).indexOf('bad') >= 0 || String(e).indexOf('too small') >= 0)){
+          setErr('密码不正确，请重新输入');
+          pwd.select && pwd.select();
+        } else {
+          setErr('加密数据加载失败，请检查网络后重试');
+        }
+      });
+  }
+
+  $id('f').addEventListener('submit', function(ev){ ev.preventDefault(); unlock(); });
+
+  var rem = $id('rem');
+  var remRec = lsGet(LS_REM);
+  if(remRec && remRec.exp > Date.now()){ rem.checked = true; $id('clr').hidden = false; }
+  rem.addEventListener('change', function(){
+    if(rem.checked){
+      lsSet(LS_REM, {exp: Date.now() + REMEMBER_MS});
+      $id('clr').hidden = false;
+    } else {
+      clearKek(true);
+      $id('clr').hidden = true;
+    }
+  });
+
+  $id('clr').addEventListener('click', function(){
+    clearKek(false).then(function(){
+      $id('clr').hidden = true;
+      setErr('已清除本机记忆，下次需输入密码');
+    });
+  });
+
+  /* 已记住的本机：自动取密文并用本地 KEK 解锁，无需输入密码 */
+  getKek().then(function(kek){
+    if(!kek) return;
+    $id('clr').hidden = false;
+    go.textContent = '本机免密解锁中 …';
+    loadVault().then(function(buf){
+      var b = parseVault(buf);
+      if(b.ver !== 3) throw new Error('old-vault');
+      return decryptWithKek(kek, b);
+    }).then(function(html){
+      showHTML(html);
+    }).catch(function(e){
+      clearKek(true);   // 清掉失效凭证，但保留勾选状态：重输一次密码即可自动续期
+      go.textContent = '解 锁';
+      setErr(e && String(e.message) === 'old-vault' ? '' : '本机记忆已过期，请重新输入密码以续期');
+    });
+  });
+
+  eye.addEventListener('click', function(){
+    var show = pwd.type === 'password';
+    pwd.type = show ? 'text' : 'password';
+    eye.setAttribute('aria-label', show ? '隐藏密码' : '显示密码');
+    pwd.focus();
+  });
+
+  pwd.addEventListener('input', function(){ if(err.textContent) setErr(''); });
+})();
+</script>
+</body>
+</html>
